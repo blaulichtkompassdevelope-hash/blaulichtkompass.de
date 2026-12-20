@@ -8,51 +8,92 @@
   <meta name="description" content="Einsätze zählen, Maßnahmen auswerten und das Jahr im Replay erleben. Entdecke Blaulicht-Log für Rettungsfachpersonal und Notärzte.">
   <link rel="canonical" href="https://blaulichtkompass.de/applikationen/blaulicht-log/">
   <link rel="icon" href="/applikationen/blaulicht-log/icon.webp">
-  <link rel="stylesheet" href="/applikationen/blaulicht-log/log.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="presentation.css">
 </head>
-<body>
-<header><nav class="wrap" aria-label="Hauptnavigation">
-  <a class="brand" href="/applikationen/blaulicht-log/"><img width="40" height="40" src="/applikationen/blaulicht-log/icon.webp" alt="">Blaulicht-Log</a>
-  <a href="/">← Blaulichtkompass</a>
-</nav></header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div class="intro">
-      <p class="label">Für den Rettungsdienst</p>
+<body class="log-landing">
+<header class="topbar-fixed">
+  <nav class="topbar-fixed-panel" aria-label="Hauptnavigation">
+    <a class="home-link" href="/">← Blaulichtkompass</a>
+    <a aria-current="page" href="#start">Blaulicht-Log</a>
+    <a href="#einblicke">App-Einblicke</a>
+    <a href="datenschutz/">Datenschutz</a>
+    <a href="/impressum/">Impressum</a>
+  </nav>
+</header>
+<main class="page-shell">
+  <section class="content-card intro-panel" id="start">
+    <div class="intro-text">
+      <div class="app-brand"><img src="icon.webp" alt="" width="58" height="58"><span>Blaulichtkompass · Einsatzlogbuch</span></div>
       <h1>Blaulicht-Log</h1>
-      <p>Dein persönliches Einsatzlogbuch. Halte fest, was du gemacht hast, und erlebe dein Jahr im Blaulicht-Replay.</p>
-      <div class="actions">
-        <a href="#einblicke">App entdecken <span aria-hidden="true">↓</span></a>
-        <a href="replay.mp4" id="film"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1L15 8 3 15Z"/></svg>Film ansehen · 9 s</a>
-      </div>
+      <p class="lead">Dein persönliches Einsatzlogbuch für den Rettungsdienst.</p>
+      <p>Erfasse deine Einsätze und Maßnahmen, verfolge deine Ausbildungsziele und blicke mit dem Blaulicht-Replay auf dein Einsatzjahr zurück.</p>
+      <div class="button-row"><a class="button button-primary" href="#einblicke">App entdecken ↓</a></div>
+      <p class="detail-note">Für Rettungssanitäter, Notfallsanitäter und Notärzte.</p>
     </div>
-  </div>
-</section>
-<section class="wrap tour" id="einblicke">
-  <p class="label">Einblicke in die App</p>
-  <h2>Was bleibt nach der Schicht?</h2>
-  <p>Wie oft hast du dieses Jahr reanimiert? Welche Maßnahmen fehlen dir noch für dein Ausbildungsziel? Wähle dein Profil, trage Einsätze nach und exportiere deine Übersicht als PDF.</p>
-  <div class="gallery">
-    <a href="01.webp" aria-label="Startseite vergrößern"><img src="01.webp" width="640" height="1138" alt="Startseite mit den letzten Einsätzen und den Funktionen zum Erfassen und Nachtragen"></a>
-    <a href="02.webp" aria-label="Statistik vergrößern"><img src="02.webp" width="640" height="1138" alt="Statistik mit der Verteilung von 126 Einsätzen nach Fachgebiet"></a>
-    <a href="06.webp" aria-label="Einsatzziel vergrößern"><img src="06.webp" width="640" height="1138" alt="Ärztliches Profil mit 366 von 500 Einsätzen im Fortschrittsring"></a>
-    <a href="07.webp" aria-label="Nachweis vergrößern"><img src="07.webp" width="640" height="1138" alt="Auswahl von Zeitraum und Maßnahmen für den PDF-Nachweis"></a>
-  </div>
-  <small>Beispielansichten mit fiktiven Daten · Zum Vergrößern auswählen</small>
-  <aside>
-    <h2>Dein Logbuch bleibt bei dir.</h2>
-    <p>Die mobile App speichert deine Einträge verschlüsselt auf deinem Gerät. Du brauchst kein Konto. Verwende nur vollständig anonymisierte oder erfundene Angaben. Das Logbuch ersetzt keine dienstliche Dokumentation.</p>
-    <a href="datenschutz/">Zum Datenschutz der App →</a>
-  </aside>
-</section>
-<dialog aria-labelledby="caption">
-  <div><strong id="caption"></strong><button type="button" aria-label="Schließen" autofocus>✕</button></div>
-  <video controls playsinline muted preload="none" aria-label="Stummer Kurzfilm mit Rettungswagen im Wald, Rettungshubschrauber und Blaulicht auf einer Fahrt" src="replay.mp4"></video>
+    <div class="clip-panel">
+      <div class="clip-grid">
+        <figure class="loop-tile"><video muted loop playsinline preload="none" poster="clip-29.webp" src="clip-29.mp4" aria-label="Rettungswagen auf einer bewaldeten Straße aus der Luft"></video></figure>
+        <figure class="loop-tile"><video muted loop playsinline preload="none" poster="clip-31.webp" src="clip-31.mp4" aria-label="Rettungshubschrauber im Flug"></video></figure>
+        <figure class="loop-tile"><video muted loop playsinline preload="none" poster="clip-33.webp" src="clip-33.mp4" aria-label="Rettungsfahrzeug auf einer Straße aus der Luft"></video></figure>
+      </div>
+      <div class="clip-controls"><span>Aufnahmen aus dem Rettungsdienst · ohne Ton</span><button id="motion" class="button button-secondary" type="button" aria-pressed="false" hidden>Clips pausieren</button></div>
+      <noscript><p class="detail-note">Die Clips werden ohne JavaScript als Standbilder angezeigt.</p></noscript>
+    </div>
+  </section>
+  <section class="content-card gallery-panel" id="einblicke">
+    <p class="section-tag">Einblicke in die App</p>
+    <h2>Deine Einsätze, deine Entwicklung.</h2>
+    <p class="section-intro">Vom ersten Logbucheintrag bis zur Jahresstatistik. Alle Ansichten sind vergrößerbar.</p>
+    <p class="media-note">KI-unterstützt erstellte Präsentationsgrafiken (Mockups) und App-Vorschauen mit fiktiven Beispieldaten. Die App-Ansichten ohne Mockup-Rahmen kannst du separat öffnen.</p>
+    <div class="gallery">
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-01.webp" data-title="Startseite · KI-unterstützte Vorschau"><img src="mock-01.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Übersicht über die gespeicherten Einsätze und Schnellzugriff zur Erfassung"></a>
+        <figcaption><strong>Startseite</strong><a class="enlarge plain-view" href="screen-01.webp" data-title="Startseite · App-Ansicht mit Beispieldaten" aria-label="Startseite ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-02.webp" data-title="Statistik · KI-unterstützte Vorschau"><img src="mock-02.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Verteilung der Einsätze nach Fachgebiet"></a>
+        <figcaption><strong>Statistik</strong><a class="enlarge plain-view" href="screen-02.webp" data-title="Statistik · App-Ansicht mit Beispieldaten" aria-label="Statistik ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-03.webp" data-title="Erfassung · KI-unterstützte Vorschau"><img src="mock-03.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Einsatz mit Fachgebiet, Situation, Maßnahmen und Reflexionspunkten"></a>
+        <figcaption><strong>Erfassung</strong><a class="enlarge plain-view" href="screen-03.webp" data-title="Erfassung · App-Ansicht mit Beispieldaten" aria-label="Erfassung ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-04.webp" data-title="Maßnahmen · KI-unterstützte Vorschau"><img src="mock-04.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Zahlen zu erfassten Maßnahmen und Situationen"></a>
+        <figcaption><strong>Maßnahmen</strong><a class="enlarge plain-view" href="screen-04.webp" data-title="Maßnahmen · App-Ansicht mit Beispieldaten" aria-label="Maßnahmen ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-05.webp" data-title="Logbuch · KI-unterstützte Vorschau"><img src="mock-05.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Liste der Einsätze mit Filtermöglichkeiten"></a>
+        <figcaption><strong>Logbuch</strong><a class="enlarge plain-view" href="screen-05.webp" data-title="Logbuch · App-Ansicht mit Beispieldaten" aria-label="Logbuch ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-06.webp" data-title="Einsatzziel · KI-unterstützte Vorschau"><img src="mock-06.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Fortschritt beim persönlichen beruflichen Einsatzziel"></a>
+        <figcaption><strong>Einsatzziel</strong><a class="enlarge plain-view" href="screen-06.webp" data-title="Einsatzziel · App-Ansicht mit Beispieldaten" aria-label="Einsatzziel ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-07.webp" data-title="PDF-Nachweis · KI-unterstützte Vorschau"><img src="mock-07.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Auswahl von Zeitraum und Maßnahmen für den Nachweis"></a>
+        <figcaption><strong>PDF-Nachweis</strong><a class="enlarge plain-view" href="screen-07.webp" data-title="PDF-Nachweis · App-Ansicht mit Beispieldaten" aria-label="PDF-Nachweis ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+      <figure class="app-preview">
+        <a class="enlarge" href="mock-08.webp" data-title="Replay · KI-unterstützte Vorschau"><img src="mock-08.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Persönlicher Jahresrückblick mit der Anzahl erfasster Einsätze"></a>
+        <figcaption><strong>Replay</strong><a class="enlarge plain-view" href="screen-08.webp" data-title="Replay · App-Ansicht mit Beispieldaten" aria-label="Replay ohne Mockup-Rahmen ansehen">App-Ansicht ansehen ↗</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="content-card privacy-panel">
+    <div>
+      <h2>Dein Logbuch bleibt bei dir.</h2>
+      <p>Deine Logbucheinträge bleiben verschlüsselt auf deinem Gerät. Du brauchst kein eigenes Nutzerkonto. Verwende ausschließlich fiktive oder vollständig anonymisierte Angaben. Die App ersetzt keine dienstliche Einsatzdokumentation.</p>
+    </div>
+    <a class="button button-secondary" href="datenschutz/">Datenschutz der App</a>
+  </section>
+  <footer class="footer-links"><a href="/">Blaulichtkompass</a><a href="datenschutz/">Datenschutz App</a><a href="/datenschutz/">Datenschutz Website</a><a href="/impressum/">Impressum</a></footer>
+</main>
+<dialog id="preview" aria-labelledby="preview-title">
+  <div class="preview-bar"><strong id="preview-title"></strong><button type="button" aria-label="Schließen" autofocus>✕</button></div>
   <img alt="">
 </dialog>
-<script src="viewer.js"></script>
-</main>
-<footer><div class="wrap"><a href="/">Blaulichtkompass</a><a href="/applikationen/blaulicht-log/datenschutz/">Datenschutz App</a><a href="/datenschutz/">Datenschutz Website</a><a href="/impressum/">Impressum</a></div></footer>
+<script src="presentation.js"></script>
 </body>
 </html>
